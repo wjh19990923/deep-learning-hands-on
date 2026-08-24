@@ -25,6 +25,13 @@
 2. [002 - 首批论文索引与笔记模板](docs/plan/002-paper-index-and-template.md)
 3. [003 - 首批原创笔记与主题对比](docs/plan/003-first-notes-and-synthesis.md)
 
+三个初始计划均已完成。当前已有：
+
+- [SENet 笔记](papers/senet.md)
+- [SKNet 笔记](papers/sknet.md)
+- [CBAM 笔记](papers/cbam.md)
+- [重标定、路由与空间选择：横向比较](topics/recalibration-routing-and-spatial-selection.md)
+
 ## 来源说明
 
 本仓库的选题起点受到《大队长手把手带你发论文》的启发，但公开内容以原始论文、论文项目页和官方代码仓库为依据，采用个人语言重新组织。本仓库不包含该书原文、截图、配图或配套代码，也不能替代原书。

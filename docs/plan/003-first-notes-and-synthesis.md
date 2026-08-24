@@ -27,4 +27,6 @@ Write the first three primary-source notes and a cross-paper comparison that dem
 
 ## Execution record
 
-Status: planned
+Status: completed
+
+Review: three primary-source notes and one independent comparison were checked for source links, clear separation of paper-reported evidence from interpretation, explicit non-reproduction status, limitations, and internal links. No source-book text, figures, screenshots, or code were used.
