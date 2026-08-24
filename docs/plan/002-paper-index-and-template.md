@@ -31,4 +31,6 @@ Seed the repository with five foundational attention papers:
 
 ## Execution record
 
-Status: planned
+Status: completed
+
+Review: five records were checked against CVF Open Access and arXiv. The index contains bibliographic facts and links only; it does not reuse explanatory prose or reproduce the source book's full paper selection. Code-license status is explicit and defaults to pending before reuse.
