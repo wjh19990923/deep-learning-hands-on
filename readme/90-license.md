@@ -1,6 +1,6 @@
 ## 参与和许可
 
-新增学习笔记前请阅读 [贡献指南](CONTRIBUTING.md) 和 [版权与来源边界](docs/copyright-and-sources.md)。如果修改了 `readme/` 中的章节，请运行：
+新增学习笔记前请阅读 [贡献指南](CONTRIBUTING.md) 和 [版权与来源边界](docs/copyright-and-sources.md)。如果修改了 `readme/` 或 `readme-en/` 中的章节，请运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/build-readme.ps1

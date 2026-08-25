@@ -1,4 +1,10 @@
 <!-- GENERATED FILE: edit readme/*.md, then run scripts/build-readme.ps1 -->
+<p align="center">
+  <a href="README.md"><strong>简体中文</strong></a>
+  &nbsp;|&nbsp;
+  <a href="README_EN.md">English</a>
+</p>
+
 # Deep Learning Hands-On
 
 这是我学习科研水神大队长所著《大队长手把手带你发论文》V2 工房版时持续整理的个人学习笔记。主线围绕书中涉及的深度学习论文与模块，同时回到原始论文、论文项目页和官方代码继续核对、比较、复现和反思。
@@ -6,7 +12,7 @@
 > [!IMPORTANT]
 > 本仓库不是原作者的官方仓库，也未获得原作者背书。仓库不包含该书原文、截图、配图或配套代码，不能替代原书；相关作品的权利归原作者及相应权利人所有。
 
-README 是本仓库的长篇入口，但它不是一个手工维护的巨型文件：内容来自 `readme/` 下按顺序编号的章节，经构建脚本合并生成。
+README 是本仓库的长篇入口，但它不是一个手工维护的巨型文件：中文版来自 `readme/`，英文版来自 `readme-en/`，两者均由构建脚本合并生成。
 
 ## 阅读导航
 
@@ -27,8 +33,9 @@ README 是本仓库的长篇入口，但它不是一个手工维护的巨型文�
 
 ## 仓库结构
 
-- `readme/`：README 的章节源文件，按文件名排序。
-- `scripts/build-readme.ps1`：把章节源文件合并为根目录 `README.md`。
+- `readme/`：中文版 README 的章节源文件，按文件名排序。
+- `readme-en/`：英文版 README 的章节源文件，按文件名排序。
+- `scripts/build-readme.ps1`：一次生成根目录的 `README.md` 和 `README_EN.md`。
 - `bibliography/`：文献目录、Consensus 核验快照及可复用的结构化数据。
 - `papers/`：按论文组织的原创精读笔记。
 - `topics/`：跨论文的主题综述与比较。
@@ -42,6 +49,7 @@ README 是本仓库的长篇入口，但它不是一个手工维护的巨型文�
 2. [002 - 首批论文索引与笔记模板](docs/plan/002-paper-index-and-template.md)
 3. [003 - 首批原创笔记与主题对比](docs/plan/003-first-notes-and-synthesis.md)
 4. [004 - 模块化 README 与全书文献目录](docs/plan/004-modular-readme-and-literature-catalog.md)
+5. [005 - 中英文 README 与语言切换](docs/plan/005-bilingual-readme.md)
 
 当前已有：
 
@@ -240,7 +248,7 @@ README 是本仓库的长篇入口，但它不是一个手工维护的巨型文�
 
 ## 参与和许可
 
-新增学习笔记前请阅读 [贡献指南](CONTRIBUTING.md) 和 [版权与来源边界](docs/copyright-and-sources.md)。如果修改了 `readme/` 中的章节，请运行：
+新增学习笔记前请阅读 [贡献指南](CONTRIBUTING.md) 和 [版权与来源边界](docs/copyright-and-sources.md)。如果修改了 `readme/` 或 `readme-en/` 中的章节，请运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/build-readme.ps1

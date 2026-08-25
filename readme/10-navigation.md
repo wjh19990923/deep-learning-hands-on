@@ -17,8 +17,9 @@
 
 ## 仓库结构
 
-- `readme/`：README 的章节源文件，按文件名排序。
-- `scripts/build-readme.ps1`：把章节源文件合并为根目录 `README.md`。
+- `readme/`：中文版 README 的章节源文件，按文件名排序。
+- `readme-en/`：英文版 README 的章节源文件，按文件名排序。
+- `scripts/build-readme.ps1`：一次生成根目录的 `README.md` 和 `README_EN.md`。
 - `bibliography/`：文献目录、Consensus 核验快照及可复用的结构化数据。
 - `papers/`：按论文组织的原创精读笔记。
 - `topics/`：跨论文的主题综述与比较。
@@ -32,6 +33,7 @@
 2. [002 - 首批论文索引与笔记模板](docs/plan/002-paper-index-and-template.md)
 3. [003 - 首批原创笔记与主题对比](docs/plan/003-first-notes-and-synthesis.md)
 4. [004 - 模块化 README 与全书文献目录](docs/plan/004-modular-readme-and-literature-catalog.md)
+5. [005 - 中英文 README 与语言切换](docs/plan/005-bilingual-readme.md)
 
 当前已有：
 
